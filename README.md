@@ -1,6 +1,6 @@
 <h2><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> नमस्ते (Namaste)🙏🏻, I'm Deepansh Sinha! <img src="https://media.giphy.com/media/12oufCB0MyZ1Go/giphy.gif" width="50"></h2>
 <div align="center">
-  <img src="https://img.shields.io/badge/Profile%20Views-877-blue" alt="Profile Views Badge"/>
+  <img src="https://img.shields.io/badge/Profile%20Views-977-blue" alt="Profile Views Badge"/>
 </div>
 
 <!-- Banners 3rd Phase : About Me -->
@@ -12,10 +12,10 @@
 <!-- About Me -->
 <p align='left'>
 
-- ⚔️ Living the grind: <b>DSA + CP</b> every single day (because green ticks hit different 😎)<br>
+- ⚔️ Living the grind: <b>DSA + CP</b> every single day (because green hit different 😎)<br>
 - 🌱 Deep diving into <b>Full Stack Web Dev</b>, where breaking & fixing is part of the fun 🚀<br>
-- 🤝 Contributing to <b>Open Source</b> — learning, sharing, and flexing commits along the way 🚀<br>
-- 🥅 <i><b>2025 Goals</b></i>: Dive into a new language/stack and make it my comfort zone ⚡<br>
+- 🤝 Contributing to <b>Open Source (Soon)</b> — learning, sharing, and flexing commits along the way 🚀<br>
+- 🥅 <i><b>2026 Goals</b></i>: Dive into a new language/stack and make it my comfort zone ⚡<br>
 - ⚡ Interests: Watching AI try to replace me while I optimize life to O(1) 🤖<br>
 
 </p>
@@ -78,7 +78,6 @@
   ![](https://ziadoua.github.io/m3-Markdown-Badges/badges/Docker/docker3.svg)
   ![](https://ziadoua.github.io/m3-Markdown-Badges/badges/Linux/linux2.svg)
 - ![](https://ziadoua.github.io/m3-Markdown-Badges/badges/NestJS/nestjs1.svg)
-  ![](https://ziadoua.github.io/m3-Markdown-Badges/badges/Jest/jest2.svg)
   ![](https://ziadoua.github.io/m3-Markdown-Badges/badges/Supabase/supabase1.svg)
 
 #### 🚦 Version Control & Documentation Tools
@@ -88,7 +87,7 @@
   ![](https://ziadoua.github.io/m3-Markdown-Badges/badges/Markdown/markdown3.svg)
 - ![](https://ziadoua.github.io/m3-Markdown-Badges/badges/Notion/notion1.svg)
   ![](https://ziadoua.github.io/m3-Markdown-Badges/badges/Figma/figma1.svg)
-  ![](https://ziadoua.github.io/m3-Markdown-Badges/badges/Hacktoberfest2023/hacktoberfest20231.svg)
+  ![](https://ziadoua.github.io/m3-Markdown-Badges/badges/HackerRank/hackerrank3.svg)
 
 <!-- Subtle divider -->
 <hr style="border:0.5px solid #ddd; margin-top: 20px; margin-bottom: 20px;">
