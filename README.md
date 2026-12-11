@@ -13,9 +13,9 @@
 <p align='left'>
 
 - ⚔️ Living the grind: <b>DSA + CP</b> every single day (because green hit different 😎)<br>
-- 🌱 Deep diving into <b>Full Stack Web Dev</b>, where breaking & fixing is part of the fun 🚀<br>
+- 🌱 Deep diving into <b>Full Stack Web Dev</b>, where breaking & fixing is part of the fun <br>
 - 🤝 Contributing to <b>Open Source (Soon)</b> — learning, sharing, and flexing commits along the way 🚀<br>
-- 🥅 <i><b>2026 Goals</b></i>: Dive into a new language/stack and make it my comfort zone ⚡<br>
+- 🥅 <i><b>2028 Goals</b></i>: Dive into a new language/stack and make it my comfort zone ⚡<br>
 - ⚡ Interests: Watching AI try to replace me while I optimize life to O(1) 🤖<br>
 
 </p>
